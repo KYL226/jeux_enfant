@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jeu de Reconnaissance des Couleurs</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <h1>Jeu de Reconnaissance des Couleurs</h1>
+        
+        <div class="level-select">
+            <label for="level">Niveau de difficulté: </label>
+            <select id="level">
+                <option value="easy">Facile (4 couleurs)</option>
+                <option value="medium">Moyen (6 couleurs)</option>
+                <option value="hard">Difficile (8 couleurs)</option>
+            </select>
+        </div>
+        
+        <div class="controls">
+            <button id="startBtn">Commencer</button>
+            <button id="replayBtn" disabled>Répéter la couleur</button>
+        </div>
+        
+        <div class="feedback" id="feedback"></div>
+        
+        <div class="score">Score: <span id="score">0</span> / <span id="total">0</span></div>
+        
+        <div class="colors-container" id="colorsContainer"></div>
+    </div>
+
+</body>
+<script src="script.js"></script>
+</html>
